@@ -74,6 +74,7 @@ Portable editions have settings stored in `config.json` directly in Playnite's f
 1. Check that your library plugin is configured and authenticated correctly via `main menu > Add-ons > Extension settings > Libraries` - make sure especially that uninstalled games are set to import if that setting is available
 2. Make sure that you're logged into the right account with the library plugin
 3. Check if the game is present in `main menu > Settings > Import exclusion list`
+4. Check that you don't have a filter enabled (via the filter panel) which would prevent games from being shown.
 
 ### My games are gone
 1. **Filtered**: Does it say "Filter enabled" in the top bar? If so, right click that text, or enable the filter panel with `ctrl+G` and click `Clear filters` at the top
