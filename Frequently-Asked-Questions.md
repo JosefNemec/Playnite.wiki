@@ -86,7 +86,7 @@ Use "funnel" filter button next to the search field to open filter panel, select
 
 ### How do I close (emulated) game with a controller?
 
-Playnite has no built-in functionality for it right now. If a game (or an emulator) doesn't have a way to exit via some menu, you will need to use a 3rd party app that can bind ALT-F4 to a controller button, for example: Controller Companion, ReWASD, JoyXoff.
+Playnite has no built-in functionality for it right now. If a game (or an emulator) doesn't have a way to exit via some menu, you will need to use a 3rd party app that can bind ALT-F4 to a controller button. Some example of apps you can use: AntiMicroX, Controller Companion, ReWASD, JoyXoff.
 
 ### How do I convert installed version to portable?
 
