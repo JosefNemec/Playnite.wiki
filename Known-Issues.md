@@ -42,14 +42,19 @@ Intel GPUs have been know to have bad compatibility with some WPF features we us
 Usually caused by slow hard drive or if GPU acceleration is disabled. To mitigate issue make sure that GPU acceleration is enabled and try to enabled `Asynchronous image loading` option. Some improvements are also planned in issue [#454](https://github.com/JosefNemec/Playnite/issues/454)
 
 Can be also caused by a custom theme depending on theme's settings and how the theme is optimized.
+
 ### Connectivity issues
 
-Usually caused by firewall blocking Playnite processes (check firewall settings) or by DNS functionality being broken on ISP's side. For the latter switch to using CloudFlare's or Google's DNS:
+Usually occurs when trying to download addons. It can happen due to multiple reasons:
+
+- firewall blocking Playnite processes
+- DNS functionality being broken on ISP's side
+- [network issue on ISP's side](https://github.com/JosefNemec/Playnite/issues/3268)
+
+In case of DNS issues, you can use CloudFlare's or Google's DNS servers:
 
 https://developers.cloudflare.com/1.1.1.1/setup/windows/  
 https://developers.google.com/speed/public-dns/docs/using#windows
-
-Restarting network router also helped to some people.
 
 ### Web view component fails to initialize
 
