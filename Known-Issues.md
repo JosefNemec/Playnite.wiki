@@ -47,7 +47,7 @@ Can be also caused by a custom theme depending on theme's settings and how the t
 
 Usually occurs when trying to download addons. It can happen due to multiple reasons:
 
-- firewall blocking Playnite processes
+- firewall or anti-virus blocking Playnite processes
 - DNS functionality being broken on ISP's side
 - [network issue on ISP's side](https://github.com/JosefNemec/Playnite/issues/3268)
 
