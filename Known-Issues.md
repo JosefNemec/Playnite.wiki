@@ -136,3 +136,11 @@ Install this: https://www.microsoft.com/en-us/p/webp-image-extensions/9pg2dk419d
 ### Rendering issues while streaming Playnite
 
 Caused by an incompatibility between streaming software (Moonlight, Parsec etc.) and UI library Playnite uses (WPF). Since Playnite has virtually no control over how the actual rendering is performed (it's obfuscated by WPF), any rendering issue can't be fixed in Playnite itself. WPF is now more or less in a maintenance mode, so we recommend reporting these issues to developers of specific streaming software, because it's more likely to get fixed there.
+
+### Playnite takes longer to start after Window update
+
+Open command prompt as admin and run `ngen.exe update` in both of these folders (not at the same time):
+```
+c:\Windows\Microsoft.NET\Framework\v4.0.30319\
+c:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+```
