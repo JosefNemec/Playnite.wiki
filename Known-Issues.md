@@ -39,7 +39,7 @@ Intel GPUs have been know to have bad compatibility with some WPF features we us
 
 ### UI stuttering and mouse lag #4
 
-Some addons (both plugins and themes) can greatly affect performance. Try disabling individual addons to find problematic one or restart Playnite in safe mode (from help menu) to test if custom addon is in fact the cause of performance issues.
+Some addons (both plugins and themes) can greatly affect performance. Try disabling individual addons to find problematic one or restart Playnite in safe mode (from help menu, it disables all custom addons) to test if custom addon is in fact the root cause of performance issues.
 
 ### UI stuttering when scrolling large lists
 
