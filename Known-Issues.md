@@ -37,6 +37,10 @@ If you have blur applied to background image (can be changed in the settings), t
 
 Intel GPUs have been know to have bad compatibility with some WPF features we use (WPF is UI library Playnite uses). If you have multiple GPUs, make sure that Playnite [is not running](https://www.digitalcitizen.life/set-which-video-cards-are-used-apps-games-windows-10/) on integrated Intel one. Otherwise you may try disabling effect like background blur and transition animations to increase performance.
 
+### UI stuttering and mouse lag #4
+
+Some addons (both plugins and themes) can greatly affect performance. Try disabling individual addons to find problematic one or restart Playnite in safe mode (from help menu) to test if custom addon is in fact the cause of performance issues.
+
 ### UI stuttering when scrolling large lists
 
 Usually caused by slow hard drive or if GPU acceleration is disabled. To mitigate issue make sure that GPU acceleration is enabled and try to enabled `Asynchronous image loading` option. Some improvements are also planned in issue [#454](https://github.com/JosefNemec/Playnite/issues/454)
