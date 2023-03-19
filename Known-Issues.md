@@ -150,3 +150,7 @@ Open command prompt as admin and run `ngen.exe update` in both of these folders 
 c:\Windows\Microsoft.NET\Framework\v4.0.30319\
 c:\Windows\Microsoft.NET\Framework64\v4.0.30319\
 ```
+
+### Issues when streaming Playnite (Moonlight, Sunshine etc.)
+
+Playnite is a standard WPF (Microsoft's application/UI framework) which obfuscates low level graphics rendering (DirectX 9 in this case) from developers. Meaning that we can't change or adjust how image rendering works and therefore any compatibility issues with streaming apps have to be solved on streaming app's side. We recommend contacting support of streaming app in question and asking them about potential WPF/Playnite compatibility settings that might need to be used.
