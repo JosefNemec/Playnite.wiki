@@ -6,6 +6,7 @@ Also make sure that hardware acceleration is not disabled in Advanced -> Perform
 
 Various anti-virus apps (mainly Malwarebytes and Avast) have been also know to have false positive detection towards Playnite and deleting our files, resulting in crashes and other weird behavior.
 
+If you have multiple GPUs (integrated and dedicated one), make sure that Playnite [is not running](https://www.digitalcitizen.life/set-which-video-cards-are-used-apps-games-windows-10/) on integrated one and uses dedicated GPU instead.
 
 ### Integrations require re-authentication when Playnite is moved/synced to a different system
 
