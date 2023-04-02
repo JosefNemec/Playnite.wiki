@@ -29,6 +29,7 @@ You may get this dialog in several cases, some examples include:
 - If Playnite is launched as admin, either manually or via compatibility flag.
 - Application that's starting Playnite is already running with elevated privileges.
 - You have UAC completely disabled in User Account Control Windows settings.
+- You are using built-in administrator Windows account.
 - You installed Playnite using unsupported method that forces it to run elevated. For example people installing using Chocolatey reported this issue.
 
 ### How do I backup Playnite library and move it to another PC?
