@@ -43,6 +43,8 @@ To manually backup data:
 
 Make sure to completely replace the folder on new drive/PC if it already exists from other installation. Just copying over existing user data will cause issues!
 
+**If you are having issues with libraries loosing authenticated status when syncing files between PCs, see [this](https://github.com/JosefNemec/Playnite/wiki/Known-Issues#integrations-require-re-authentication-when-playnite-is-movedsynced-to-a-different-system).**
+
 ### Does Playnite support X controller?
 
 [[Gamepad-Controller-support]]
