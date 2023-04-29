@@ -1,6 +1,6 @@
 ## Building
 
-Visual Studio 2017/2019 and .NET SDK 4.6.2 is required to build the application.
+Visual Studio and .NET SDK 4.6.2 is required to build the application.
 
 For building inside VS make sure you are switched to `x86` solution configuration.
 
@@ -19,6 +19,6 @@ Several Playnite features depended on a separate Playnite service. Specifically:
 
 **DO NOT run let development builds connect to production service instance. This might potentially lead to serious issues causing problems to all users!**
 
-Backend project can be found in a [separate repository](https://github.com/JosefNemec/PlayniteBackend), .NET Core 3.1 and MongoDB are required.
+Backend project can be found in a [separate repository](https://github.com/JosefNemec/PlayniteBackend), .NET 7 and MongoDB are required.
 
 You will need to provide your own Twitch API keys (IGDB is owned by Twitch) in app settings file for IGDB integration to work.
