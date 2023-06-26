@@ -32,6 +32,14 @@ You may get this dialog in several cases, some examples include:
 - You are using built-in administrator Windows account.
 - You installed Playnite using unsupported method that forces it to run elevated. For example people installing using Chocolatey reported this issue.
 
+### How do I start from scratch with fresh Playnite install?
+
+For portable installations: Just remove program folder with the old instance and make new portable install.
+
+For standard installations:
+- uninstall Playnite via standard Windows app management (from start menu or apps settings dialog)
+- delete [%appdata%\Playnite](#Preamble) folder with user generated files (those are not removed by our uninstaller automatically)
+
 ### How do I backup Playnite library and move it to another PC?
 
 Playnite 10 introduced built-in options to backup and restore Playnite data accessible from the Library menu.
