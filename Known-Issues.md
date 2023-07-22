@@ -58,6 +58,7 @@ Usually occurs when trying to download addons. It can happen due to multiple rea
 - firewall or anti-virus blocking Playnite processes
 - DNS functionality being broken on ISP's side
 - [network issue on ISP's side](https://github.com/JosefNemec/Playnite/issues/3268)
+- restarting internet modem also helped some people to fix network related issues
 
 In case of DNS issues, you can use CloudFlare's or Google's DNS servers:
 
