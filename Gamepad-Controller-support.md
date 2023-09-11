@@ -6,3 +6,5 @@ Some wrappers available (not all of them):
 - [x360ce](https://www.x360ce.com/)
 - [ds4windows](https://ryochan7.github.io/ds4windows-site/)
 - [XOutput](https://github.com/csutorasa/XOutput)
+
+If you have properly working XInput controller and Playnite is still unable to recognize it, try disabling `Primary controller only` option in Fullscreen mode's input settings.
