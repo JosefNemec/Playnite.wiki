@@ -150,10 +150,10 @@ Caused by an incompatibility between streaming software (Moonlight, Parsec etc.)
 
 ### Playnite takes longer to start after Window update
 
-Open command prompt as admin and run `ngen.exe update` in both of these folders (not at the same time):
+Open command prompt as admin and run these commands:
 ```
-c:\Windows\Microsoft.NET\Framework\v4.0.30319\
-c:\Windows\Microsoft.NET\Framework64\v4.0.30319\
+c:\Windows\Microsoft.NET\Framework\v4.0.30319\ngen.exe update
+c:\Windows\Microsoft.NET\Framework64\v4.0.30319\ngen.exe update
 ```
 
 ### Input doesn't work in Fullscreen mode after exiting a game
