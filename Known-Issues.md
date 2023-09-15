@@ -8,6 +8,8 @@ Various anti-virus apps (mainly Malwarebytes and Avast) have been also know to h
 
 If you have multiple GPUs (integrated and dedicated one), make sure that Playnite [is not running](https://www.digitalcitizen.life/set-which-video-cards-are-used-apps-games-windows-10/) on integrated one and uses dedicated GPU instead.
 
+System file corruptions are also know to cause random crashes. Try reinstalling latest version of .NET Framework and running system integrity check using [sfc utility](https://support.microsoft.com/en-au/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e).
+
 ### Integrations require re-authentication when Playnite is moved/synced to a different system
 
 Some services invalidate authentication sessions when they are moved to a different system. This is standard security feature and something library integrations can't circumvent. It is generally recommend to not sync files that might be tied to a specific user/system location, this primarily means `browsercache` and `ExtensionsData` folders, those are folders generally used by library integrations to store authentication sessions and should not be synced/moved from one system to another.
