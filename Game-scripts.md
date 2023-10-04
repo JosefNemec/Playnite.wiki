@@ -1,1 +1,1 @@
-Moved here: https://playnite.link/docs/master/manual/gameScripts.html
+Moved here: https://api.playnite.link/docs/manual/features/scriptingSupport/scriptingSupportOverview.html
