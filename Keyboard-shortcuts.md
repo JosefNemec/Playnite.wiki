@@ -1,1 +1,1 @@
-Moved here: https://api.playnite.link/docs/manual/gettingStarted/playniteDesktopMode.html?q=keyboard%20shortcuts#keyboard-shortcuts
+Moved here: https://api.playnite.link/docs/manual/gettingStarted/playniteDesktopMode.html#keyboard-shortcuts
