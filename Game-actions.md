@@ -1,1 +1,1 @@
-Moved here: https://playnite.link/docs/master/manual/gameActions.html
+Moved here: https://api.playnite.link/docs/manual/library/games/gameActions.html
