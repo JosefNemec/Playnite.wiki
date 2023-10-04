@@ -1,1 +1,1 @@
-Moved here: https://playnite.link/docs/master/manual/cmdlineArguments.html
+Moved here: https://api.playnite.link/docs/manual/advanced/cmdlineArguments.html
