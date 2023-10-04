@@ -1,4 +1,4 @@
-## Making themes
+# Making themes
 
 Moved here: https://api.playnite.link/docs/tutorials/index.html
 
