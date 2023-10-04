@@ -1,1 +1,1 @@
-Moved here: https://playnite.link/docs/master/manual/emulators.html
+Moved here: https://api.playnite.link/docs/manual/features/emulationSupport/addingNewEmulators.html
