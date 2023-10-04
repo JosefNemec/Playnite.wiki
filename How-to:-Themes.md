@@ -1,5 +1,7 @@
 ## Making themes
-Documentation about theme editing can be found on our [SDK portal](https://playnite.link/docs/master/tutorials/themes/introduction.html).
 
-# Downloading themes
-Main menu -> Addons -> Browse -> Themes in Desktop mode
+Moved here: https://api.playnite.link/docs/tutorials/index.html
+
+# Downloading and installing themes
+
+Moved here: https://api.playnite.link/docs/manual/features/themesSupport/installingThemes.html
