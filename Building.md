@@ -13,6 +13,8 @@ Fullscreen mode uses [custom font files](https://assetstore.unity.com/packages/2
 
 ## Playnite Services deployment
 Several Playnite features depended on a separate Playnite service. Specifically:
+
+* Addons browser
 * Steam library import
 * IGDB integration
 * Patreon integration
