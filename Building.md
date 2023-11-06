@@ -19,8 +19,6 @@ Several Playnite features depended on a separate Playnite service. Specifically:
 * IGDB integration
 * Patreon integration
 
-**DO NOT run let development builds connect to production service instance. This might potentially lead to serious issues causing problems to all users!**
-
 Backend project can be found in a [separate repository](https://github.com/JosefNemec/PlayniteBackend), .NET 7 and MongoDB are required.
 
 You will need to provide your own Twitch API keys (IGDB is owned by Twitch) in app settings file for IGDB integration to work.
